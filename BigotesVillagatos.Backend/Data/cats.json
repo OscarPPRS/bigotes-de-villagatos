@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "canela",
+    "Name": "Canela",
+    "Age": 2,
+    "Personality": "Curiosa, activa y muy juguetona.",
+    "Story": "La encontraron de cachorro en un solar y le encanta subirse a los sitios más altos de la casa."
+  },
+  {
+    "Id": "pistacho",
+    "Name": "Pistacho",
+    "Age": 4,
+    "Personality": "Tranquilo y cariñoso, siempre busca mimos.",
+    "Story": "Vivió con una señora mayor que ya no podía cuidarlo y llegó a la protectora con su manta favorita."
+  },
+  {
+    "Id": "luna",
+    "Name": "Luna",
+    "Age": 3,
+    "Personality": "Cariñosa, bonachona y un poco payasa. Se lleva bien con niños, gatos y perros.",
+    "Story": "Pasó una temporada en una colonia felina. Ahora vive en una casa de acogida con otros gatos mientras espera una familia."
+  }
+]
